@@ -1,0 +1,10 @@
+{
+  "name": "Ferreteria_Api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
